@@ -1,0 +1,92 @@
+[
+    {
+        "customer_id": 70,
+        "name": "Kathy Robinson",
+        "email": "evansjeffrey@example.net",
+        "total_revenue": 3703.08,
+        "total_orders": 2,
+        "avg_order_value": 1851.54,
+        "top_products": "[{\"product_id\":78,\"name\":\"Person sing\",\"category\":\"sports\",\"revenue\":806.85},{\"product_id\":102,\"name\":\"Whether reveal\",\"category\":\"sports\",\"revenue\":892.2},{\"product_id\":231,\"name\":\"Green break\",\"category\":\"books\",\"revenue\":768.6}]"
+    },
+    {
+        "customer_id": 38,
+        "name": "Amy Murphy",
+        "email": "kathryn39@example.net",
+        "total_revenue": 2301.29,
+        "total_orders": 3,
+        "avg_order_value": 767.0966666666667,
+        "top_products": "[{\"product_id\":53,\"name\":\"Eat reflect\",\"category\":\"home\",\"revenue\":759.8},{\"product_id\":114,\"name\":\"Win choose\",\"category\":\"sports\",\"revenue\":482.44},{\"product_id\":121,\"name\":\"Role set\",\"category\":\"electronics\",\"revenue\":438.1}]"
+    },
+    {
+        "customer_id": 276,
+        "name": "Henry Wheeler",
+        "email": "robert39@example.com",
+        "total_revenue": 2236.53,
+        "total_orders": 3,
+        "avg_order_value": 745.5100000000001,
+        "top_products": "[{\"product_id\":98,\"name\":\"Oil budget\",\"category\":\"clothing\",\"revenue\":722.88},{\"product_id\":119,\"name\":\"Real develop\",\"category\":\"electronics\",\"revenue\":989.2},{\"product_id\":262,\"name\":\"Woman sort\",\"category\":\"books\",\"revenue\":263.6}]"
+    },
+    {
+        "customer_id": 51,
+        "name": "Christina Hunter",
+        "email": "stoutbailey@example.net",
+        "total_revenue": 2189.92,
+        "total_orders": 4,
+        "avg_order_value": 547.48,
+        "top_products": "[{\"product_id\":23,\"name\":\"Across tend\",\"category\":\"sports\",\"revenue\":417.39},{\"product_id\":51,\"name\":\"Happen knowledge\",\"category\":\"clothing\",\"revenue\":401.46},{\"product_id\":122,\"name\":\"Growth former\",\"category\":\"home\",\"revenue\":718.64}]"
+    },
+    {
+        "customer_id": 141,
+        "name": "Elaine Anderson",
+        "email": "websterjessica@example.org",
+        "total_revenue": 2100.18,
+        "total_orders": 3,
+        "avg_order_value": 700.06,
+        "top_products": "[{\"product_id\":158,\"name\":\"Wall store\",\"category\":\"sports\",\"revenue\":399.55},{\"product_id\":238,\"name\":\"Middle serve\",\"category\":\"electronics\",\"revenue\":388.34},{\"product_id\":273,\"name\":\"Enter white\",\"category\":\"electronics\",\"revenue\":397.72}]"
+    },
+    {
+        "customer_id": 270,
+        "name": "Manuel Higgins",
+        "email": "gardnercrystal@example.org",
+        "total_revenue": 2056.4,
+        "total_orders": 3,
+        "avg_order_value": 685.4666666666667,
+        "top_products": "[{\"product_id\":193,\"name\":\"Design day\",\"category\":\"clothing\",\"revenue\":659.85},{\"product_id\":209,\"name\":\"Door fish\",\"category\":\"electronics\",\"revenue\":735.44},{\"product_id\":264,\"name\":\"Trade not\",\"category\":\"home\",\"revenue\":350.88}]"
+    },
+    {
+        "customer_id": 169,
+        "name": "Eric Thompson",
+        "email": "cory40@example.net",
+        "total_revenue": 2047.51,
+        "total_orders": 2,
+        "avg_order_value": 1023.755,
+        "top_products": "[{\"product_id\":10,\"name\":\"Here of\",\"category\":\"clothing\",\"revenue\":441.15},{\"product_id\":22,\"name\":\"Partner military\",\"category\":\"sports\",\"revenue\":544.76},{\"product_id\":71,\"name\":\"Other religious\",\"category\":\"books\",\"revenue\":603.9}]"
+    },
+    {
+        "customer_id": 95,
+        "name": "Nicole Phillips",
+        "email": "mollyrodriguez@example.net",
+        "total_revenue": 1853.2,
+        "total_orders": 1,
+        "avg_order_value": 1853.2,
+        "top_products": "[{\"product_id\":59,\"name\":\"Amount write\",\"category\":\"electronics\",\"revenue\":779.55},{\"product_id\":142,\"name\":\"Station training\",\"category\":\"electronics\",\"revenue\":161.8},{\"product_id\":271,\"name\":\"Beautiful light\",\"category\":\"electronics\",\"revenue\":911.85}]"
+    },
+    {
+        "customer_id": 210,
+        "name": "Elizabeth Klein",
+        "email": "ksmith@example.net",
+        "total_revenue": 1736.9499999999998,
+        "total_orders": 2,
+        "avg_order_value": 868.4749999999999,
+        "top_products": "[{\"product_id\":12,\"name\":\"Off thing\",\"category\":\"clothing\",\"revenue\":462.32},{\"product_id\":18,\"name\":\"Street gun\",\"category\":\"sports\",\"revenue\":524.85},{\"product_id\":181,\"name\":\"Send close\",\"category\":\"home\",\"revenue\":494.34}]"
+    },
+    {
+        "customer_id": 299,
+        "name": "Heidi Dean",
+        "email": "jking@example.org",
+        "total_revenue": 1687.8400000000001,
+        "total_orders": 3,
+        "avg_order_value": 562.6133333333333,
+        "top_products": "[{\"product_id\":138,\"name\":\"Management skin\",\"category\":\"books\",\"revenue\":152.36},{\"product_id\":146,\"name\":\"What heavy\",\"category\":\"clothing\",\"revenue\":613.88},{\"product_id\":197,\"name\":\"Degree really\",\"category\":\"home\",\"revenue\":692.2}]"
+    }
+]
